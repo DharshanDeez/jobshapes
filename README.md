@@ -22,8 +22,9 @@ npm run dev
 1. **Desktop:** job list beside the map — select a job → card highlight + map fly-to + popup (title, company, Apply).
 2. **Map marker click** → same selection sync in the list.
 3. **Apply** → opens the real career page in a new tab (titles match those JDs).
-4. **Mobile:** Jobs / Map tabs; selecting a job switches to Map.
-5. **Map failure** → clear fallback with Retry (job list still works).
+4. **Remote job** → Smartsheet Software Engineer I (Greenhouse link) has no pin; centered “Fully remote” panel + Apply.
+5. **Mobile:** Jobs / Map tabs; selecting a job switches to Map.
+6. **Map failure** → clear fallback with Retry (job list still works).
 
 ## Project structure
 
@@ -47,4 +48,4 @@ src/
 
 ## Sample data
 
-Four roles from the assessment Apply links (`501218`, `500050`, `500032`, `500021`), with titles taken from each live JD.
+Four Hyderabad roles from the assessment Apply links (`501218`, `500050`, `500032`, `500021`), titles from each live JD, plus one real **remote** Smartsheet role (`location: null`, no marker).

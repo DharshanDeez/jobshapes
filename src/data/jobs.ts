@@ -69,6 +69,20 @@ export const SAMPLE_JOBS: Job[] = [
       pincode: '500021',
     },
   },
+  /**
+   * Real remote role (no office pin).
+   * Source: Smartsheet Greenhouse — Remote Eligible / USA.
+   * Exercises list-only + centered “Fully remote” map panel UX.
+   */
+  {
+    id: 'smartsheet-swe-i-remote',
+    title: 'Software Engineer I',
+    company: 'Smartsheet',
+    city: 'Remote',
+    employmentType: 'Full-time',
+    applyUrl: 'https://job-boards.greenhouse.io/smartsheet/jobs/8347710',
+    location: null,
+  },
 ]
 
 /** Alias kept for existing imports / readability. */
