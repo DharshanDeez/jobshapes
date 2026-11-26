@@ -4,16 +4,17 @@ import { isLocatedJob } from '../types/job'
 /**
  * Sample dataset for the assessment.
  *
- * Source: career page links + Hyderabad pincodes.
- * Lat/lng are approximate area centers used only for demo markers.
+ * Titles match the live Apply JD pages for each career URL.
+ * Lat/lng are approximate area centers from the given Hyderabad pincodes
+ * (used only for demo markers).
  */
 export const SAMPLE_JOBS: Job[] = [
   {
-    id: 'ms-frontend-freelance',
-    title: 'Front-End Developer (Freelance) – React/Next.js',
+    id: 'ms-senior-cet',
+    title: 'Senior Critical Environment Technician',
     company: 'Microsoft',
     city: 'Hyderabad',
-    employmentType: 'Contract',
+    employmentType: 'Full-time',
     applyUrl:
       'https://apply.careers.microsoft.com/careers/job?pid=1970393557027262&hl=en',
     location: {
@@ -25,7 +26,7 @@ export const SAMPLE_JOBS: Job[] = [
   },
   {
     id: 'infosys-external-256836',
-    title: 'Software Engineer',
+    title: 'GEN AI Lead',
     company: 'Infosys',
     city: 'Hyderabad',
     employmentType: 'Full-time',
@@ -55,7 +56,7 @@ export const SAMPLE_JOBS: Job[] = [
   },
   {
     id: 'epam-data-devops',
-    title: 'Data DevOps Engineer with Azure Databricks (Senior/Lead)',
+    title: 'Data DevOps Engineer with Azure, Databricks [Senior/Lead]',
     company: 'EPAM',
     city: 'Hyderabad',
     employmentType: 'Full-time',
@@ -67,20 +68,6 @@ export const SAMPLE_JOBS: Job[] = [
       label: 'Abids / Central Hyderabad',
       pincode: '500021',
     },
-  },
-  /**
-   * Real remote role from the web (no office pin).
-   * Source: Smartsheet Greenhouse board — Remote Eligible / USA.
-   * Exercises list-only + centered “Fully remote” map panel UX.
-   */
-  {
-    id: 'smartsheet-swe-i-remote',
-    title: 'Software Engineer I (Remote Eligible)',
-    company: 'Smartsheet',
-    city: 'Remote',
-    employmentType: 'Full-time',
-    applyUrl: 'https://job-boards.greenhouse.io/smartsheet/jobs/8347710',
-    location: null,
   },
 ]
 
