@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,560;9..144,650&family=Manrope:wght@400;500;600;700&display=swap');
+@import 'tailwindcss';
+
+@theme {
+  --font-sans: 'Manrope', ui-sans-serif, sans-serif;
+  --font-display: 'Fraunces', ui-serif, Georgia, serif;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#root {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+  text-align: initial;
+  border: none;
+  min-height: 100svh;
+}
+
+/* Leaflet overrides */
+.leaflet-container {
+  font-family: var(--font-sans);
+  background: #e7e5e4;
+  z-index: 0;
+}
+
+.leaflet-control-attribution {
+  font-size: 10px;
+  background: rgba(255, 255, 255, 0.85) !important;
+}
+
+.leaflet-popup-content-wrapper {
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(28, 25, 23, 0.16);
+  padding: 2px 4px;
+}
+
+.leaflet-popup-content {
+  margin: 10px 12px;
+}
+
+.leaflet-container a {
+  color: inherit;
+}
+
+.leaflet-popup-content a {
+  color: #fff !important;
+  text-decoration: none;
+}
+
+.leaflet-popup-content a:hover,
+.leaflet-popup-content a:focus,
+.leaflet-popup-content a:visited,
+.leaflet-popup-content a:active {
+  color: #fff !important;
+}
+
+.leaflet-popup-tip {
+  box-shadow: 0 4px 12px rgba(28, 25, 23, 0.12);
+}
+
+.jobshapes-marker {
+  background: transparent;
+  border: none;
+}
+
+.jobshapes-marker__pin {
+  position: relative;
+  display: block;
+  width: var(--marker-size, 28px);
+  height: var(--marker-size, 28px);
+  transform-origin: bottom center;
+  transition:
+    transform 220ms ease,
+    filter 220ms ease;
+  filter: drop-shadow(0 4px 8px rgba(28, 25, 23, 0.28));
+}
+
+.jobshapes-marker__pin::before {
+  content: '';
+  position: absolute;
+  inset: 0 12% 18% 12%;
+  border-radius: 50% 50% 50% 0;
+  background: var(--marker-color, #1c1917);
+  transform: rotate(-45deg);
+}
+
+.jobshapes-marker__dot {
+  position: absolute;
+  left: 50%;
+  top: 34%;
+  width: 28%;
+  height: 28%;
+  border-radius: 999px;
+  background: #ecfdf5;
+  transform: translate(-50%, -50%);
+  z-index: 1;
+}
+
+.jobshapes-marker__pin.is-selected {
+  transform: scale(1.08);
+  filter: drop-shadow(0 6px 12px rgba(15, 118, 110, 0.35));
+}
